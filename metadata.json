@@ -1,0 +1,6 @@
+{
+  "name": "NEEVEX",
+  "description": "Full-stack digital marketing and web development agency platform with lead management, portfolio, SEO blog, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
